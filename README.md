@@ -125,7 +125,7 @@ If you find this work useful, please cite:
 ```bibtex
 @inproceedings{ahtesham2027invariantatoms,
   title     = {Invariant Atoms: Sparse Coordinates of Local Semantic Geometry in Language Model Representations},
-  author    = {Ahtesham, Muhammad and Zhong, Xin},
+  author    = {Muhammad Ahtesham and Xin Zhong},
   booktitle = {International Conference on Learning Representations (ICLR)},
   year      = {2027}
 }
