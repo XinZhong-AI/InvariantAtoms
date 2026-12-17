@@ -123,9 +123,9 @@ For an anchor representation $z$, a held-out SC variant gives $\Delta z_{\text{s
 If you find this work useful, please cite:
 
 ```bibtex
-@inproceedings{TODO2027invariantatoms,
+@inproceedings{ahtesham2027invariantatoms,
   title     = {Invariant Atoms: Sparse Coordinates of Local Semantic Geometry in Language Model Representations},
-  author    = {TODO},
+  author    = {Ahtesham, Muhammad and Zhong, Xin},
   booktitle = {International Conference on Learning Representations (ICLR)},
   year      = {2027}
 }
