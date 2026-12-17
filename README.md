@@ -4,9 +4,8 @@
 
 **ICLR 2027**
 
-<!-- TODO: replace the links below with the real paper and OpenReview URLs -->
-[![Paper](https://img.shields.io/badge/Paper-OpenReview-8c1b13.svg)](https://openreview.net/forum?id=TODO)
-[![arXiv](https://img.shields.io/badge/arXiv-TODO-b31b1b.svg)](https://arxiv.org/abs/TODO)
+[![Paper](https://img.shields.io/badge/Paper-OpenReview-8c1b13.svg)](https://openreview.net/forum?id=dOgxNVt2JF)
+[![arXiv](https://img.shields.io/badge/arXiv-2609.36451-b31b1b.svg)](https://arxiv.org/abs/2609.36451)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](requirements.txt)
 
 <img src="assets/overview.jpg" alt="Overview of the invariant-atom framework" width="90%">
